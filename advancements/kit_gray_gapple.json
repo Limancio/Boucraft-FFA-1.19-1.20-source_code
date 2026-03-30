@@ -1,0 +1,23 @@
+{
+    "display": {
+        "icon": {
+            "item": "minecraft:enchanted_golden_apple"
+        },
+        "title": "La Manzana y el Árbol",
+        "description": "Consume una Manzana Dorada Encantada",
+        "frame": "goal"
+    },
+    "parent": "boucraft_arena_ffa:ffa/kit_gray",
+    "criteria": {
+        "gray_kit_criteria": {
+            "trigger": "minecraft:impossible",
+            "conditions": {
+                "requirements": [
+                    [
+                        "minecraft:impossible"
+                    ]
+                ]
+            }
+        }
+    }
+}

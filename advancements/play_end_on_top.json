@@ -1,0 +1,23 @@
+{
+    "display": {
+        "icon": {
+            "item": "minecraft:trident"
+        },
+        "title": "Esto es algo entre nosotros 3...",
+        "description": "Finaliza la arena entre los 3 primeros",
+        "frame": "challenge"
+    },  
+    "parent": "boucraft_arena_ffa:ffa/play_root",
+    "criteria": {
+        "end_on_top_criteria": {
+            "trigger": "minecraft:impossible",
+            "conditions": {
+                "requirements": [
+                    [
+                        "minecraft:impossible"
+                    ]
+                ]
+            }
+        }
+    }
+}

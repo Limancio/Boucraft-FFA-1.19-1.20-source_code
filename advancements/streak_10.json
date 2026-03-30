@@ -1,0 +1,22 @@
+{
+    "display": {
+        "icon": {
+            "item": "minecraft:ender_pearl"
+        },
+        "title": "¡Estoy en Racha! x2",
+        "description": "Consigue 10 Eliminaciones sin morir"
+    },
+    "parent": "boucraft_arena_ffa:ffa/streak_5",
+    "criteria": {
+        "streak_criteria": {
+            "trigger": "minecraft:impossible",
+            "conditions": {
+                "requirements": [
+                    [
+                        "minecraft:impossible"
+                    ]
+                ]
+            }
+        }
+    }
+}

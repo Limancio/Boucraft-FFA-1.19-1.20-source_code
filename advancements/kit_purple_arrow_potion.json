@@ -1,0 +1,23 @@
+{
+    "display": {
+        "icon": {
+            "item": "minecraft:tipped_arrow"
+        },
+        "title": "¡¡Y que no vuelva!!",
+        "description": "Elimina un jugador con una poción a mas de 10 metros de distancia",
+        "frame": "challenge"
+    },
+    "parent": "boucraft_arena_ffa:ffa/kit_purple",
+    "criteria": {
+        "purple_kit_criteria": {
+            "trigger": "minecraft:impossible",
+            "conditions": {
+                "requirements": [
+                    [
+                        "minecraft:impossible"
+                    ]
+                ]
+            }
+        }
+    }
+}

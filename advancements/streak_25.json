@@ -1,0 +1,23 @@
+{
+    "display": {
+        "icon": {
+            "item": "minecraft:netherite_helmet"
+        },
+        "title": "¡Juguemos un 25!",
+        "description": "Consigue 25 Eliminaciones sin morir",
+        "frame": "challenge"
+    },
+    "parent": "boucraft_arena_ffa:ffa/streak_20",
+    "criteria": {
+        "streak_criteria": {
+            "trigger": "minecraft:impossible",
+            "conditions": {
+                "requirements": [
+                    [
+                        "minecraft:impossible"
+                    ]
+                ]
+            }
+        }
+    }
+}

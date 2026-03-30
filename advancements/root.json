@@ -1,0 +1,22 @@
+{
+    "display": {
+        "icon": {
+            "item": "minecraft:mycelium"
+        },
+        "title": "Arena FFA",
+        "description": {"text":"¿Dónde está la arena?"},
+        "background": "minecraft:textures/block/mycelium_top.png"
+    },
+    "criteria": {
+        "first_join": {
+            "trigger": "minecraft:impossible",
+            "conditions": {
+                "requirements": [
+                    [
+                        "minecraft:impossible"
+                    ]
+                ]
+            }
+        }
+    }
+}

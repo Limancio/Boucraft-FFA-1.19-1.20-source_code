@@ -1,0 +1,22 @@
+{
+    "display": {
+        "icon": {
+            "item": "minecraft:bow"
+        },
+        "title": "Sigue la flecha",
+        "description": "Consigue 10 Eliminaciones con el Kit Flecha"
+    },
+    "parent": "boucraft_arena_ffa:ffa/kit_root",
+    "criteria": {
+        "green_kit_criteria": {
+            "trigger": "minecraft:impossible",
+            "conditions": {
+                "requirements": [
+                    [
+                        "minecraft:impossible"
+                    ]
+                ]
+            }
+        }
+    }
+}

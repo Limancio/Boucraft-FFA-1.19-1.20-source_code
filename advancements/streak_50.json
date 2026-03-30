@@ -1,0 +1,23 @@
+{
+    "display": {
+        "icon": {
+            "item": "minecraft:end_portal_frame"
+        },
+        "title": "50 Sombras y un Ganador",
+        "description": "Consigue 50 Eliminaciones sin morir y finaliza la arena.",
+        "frame": "challenge"
+    },
+    "parent": "boucraft_arena_ffa:ffa/streak_45",
+    "criteria": {
+        "streak_criteria": {
+            "trigger": "minecraft:impossible",
+            "conditions": {
+                "requirements": [
+                    [
+                        "minecraft:impossible"
+                    ]
+                ]
+            }
+        }
+    }
+}

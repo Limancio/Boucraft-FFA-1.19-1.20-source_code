@@ -1,0 +1,22 @@
+{
+    "display": {
+        "icon": {
+            "item": "minecraft:iron_sword"
+        },
+        "title": "¿Para cúando de netherite?",
+        "description": "Consigue 10 Eliminaciones con el Kit Clasico"
+    },
+    "parent": "boucraft_arena_ffa:ffa/kit_root",
+    "criteria": {
+        "blue_kit_criteria": {
+            "trigger": "minecraft:impossible",
+            "conditions": {
+                "requirements": [
+                    [
+                        "minecraft:impossible"
+                    ]
+                ]
+            }
+        }
+    }
+}

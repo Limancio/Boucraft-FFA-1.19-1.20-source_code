@@ -1,0 +1,23 @@
+{
+    "display": {
+        "icon": {
+            "item": "minecraft:golden_sword"
+        },
+        "title": "¿Deberia cambiar de Kit?",
+        "description": "Consigue 5 Eliminaciones con la espada utilizando el Kit Flecha",
+        "frame": "goal"
+    },
+    "parent": "boucraft_arena_ffa:ffa/kit_green",
+    "criteria": {
+        "green_kit_criteria": {
+            "trigger": "minecraft:impossible",
+            "conditions": {
+                "requirements": [
+                    [
+                        "minecraft:impossible"
+                    ]
+                ]
+            }
+        }
+    }
+}

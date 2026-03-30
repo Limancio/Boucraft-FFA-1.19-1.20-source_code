@@ -1,0 +1,22 @@
+{
+    "display": {
+        "icon": {
+            "item": "minecraft:totem_of_undying"
+        },
+        "title": "¡Estoy en Racha!",
+        "description": "Consigue 5 Eliminaciones sin morir"
+    },
+    "parent": "boucraft_arena_ffa:ffa/streak_root",
+    "criteria": {
+        "streak_criteria": {
+            "trigger": "minecraft:impossible",
+            "conditions": {
+                "requirements": [
+                    [
+                        "minecraft:impossible"
+                    ]
+                ]
+            }
+        }
+    }
+}

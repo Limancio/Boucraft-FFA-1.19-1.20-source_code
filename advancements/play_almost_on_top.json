@@ -1,0 +1,23 @@
+{
+    "display": {
+        "icon": {
+            "item": "minecraft:charcoal"
+        },
+        "title": "A un paso de la cima",
+        "description": "Finaliza la arena en la 4ta posición",
+        "frame": "challenge"
+    },  
+    "parent": "boucraft_arena_ffa:ffa/play_root",
+    "criteria": {
+        "almost_on_top_criteria": {
+            "trigger": "minecraft:impossible",
+            "conditions": {
+                "requirements": [
+                    [
+                        "minecraft:impossible"
+                    ]
+                ]
+            }
+        }
+    }
+}

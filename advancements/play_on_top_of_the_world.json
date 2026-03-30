@@ -1,0 +1,24 @@
+{
+    "display": {
+        "icon": {
+            "item": "minecraft:cooked_chicken"
+        },
+        "title": "¡¡Winner Winner, Chicken Dinner!!",
+        "description": "Se el jugador con más puntos al finalizar la arena.",
+        "frame": "challenge",
+        "hidden": true
+    },  
+    "parent": "boucraft_arena_ffa:ffa/play_root",
+    "criteria": {
+        "winner_winner_chicken_dinner_criteria": {
+            "trigger": "minecraft:impossible",
+            "conditions": {
+                "requirements": [
+                    [
+                        "minecraft:impossible"
+                    ]
+                ]
+            }
+        }
+    }
+}

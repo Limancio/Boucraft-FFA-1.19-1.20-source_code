@@ -1,0 +1,23 @@
+{
+    "display": {
+        "icon": {
+            "item": "minecraft:netherite_chestplate"
+        },
+        "title": "I can dance all day!",
+        "description": "Consigue 40 Eliminaciones sin morir",
+        "frame": "challenge"
+    },
+    "parent": "boucraft_arena_ffa:ffa/streak_20",
+    "criteria": {
+        "streak_criteria": {
+            "trigger": "minecraft:impossible",
+            "conditions": {
+                "requirements": [
+                    [
+                        "minecraft:impossible"
+                    ]
+                ]
+            }
+        }
+    }
+}

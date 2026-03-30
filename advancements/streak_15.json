@@ -1,0 +1,23 @@
+{
+    "display": {
+        "icon": {
+            "item": "minecraft:enchanted_golden_apple"
+        },
+        "title": "¡Escoba!",
+        "description": "Consigue 15 Eliminaciones sin morir",
+        "frame": "goal"
+    },
+    "parent": "boucraft_arena_ffa:ffa/streak_10",
+    "criteria": {
+        "streak_criteria": {
+            "trigger": "minecraft:impossible",
+            "conditions": {
+                "requirements": [
+                    [
+                        "minecraft:impossible"
+                    ]
+                ]
+            }
+        }
+    }
+}

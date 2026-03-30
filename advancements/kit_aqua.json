@@ -1,0 +1,23 @@
+{
+    "display": {
+        "icon": {
+            "item": "minecraft:trident"
+        },
+        "title": "Como pez en el agua",
+        "description": "Consigue 10 Eliminaciones con el Kit Turtuga"
+    },
+    "parent": "boucraft_arena_ffa:ffa/kit_root",
+    "hidden": true,
+    "criteria": {
+        "aqua_kit_criteria": {
+            "trigger": "minecraft:impossible",
+            "conditions": {
+                "requirements": [
+                    [
+                        "minecraft:impossible"
+                    ]
+                ]
+            }
+        }
+    }
+}

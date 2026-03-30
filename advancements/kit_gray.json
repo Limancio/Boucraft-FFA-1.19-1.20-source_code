@@ -1,0 +1,22 @@
+{
+    "display": {
+        "icon": {
+            "item": "minecraft:shield"
+        },
+        "title": "Entre el hacha y el escudo",
+        "description": "Consigue 10 Eliminaciones con el Kit Protector"
+    },
+    "parent": "boucraft_arena_ffa:ffa/kit_root",
+    "criteria": {
+        "gray_kit_criteria": {
+            "trigger": "minecraft:impossible",
+            "conditions": {
+                "requirements": [
+                    [
+                        "minecraft:impossible"
+                    ]
+                ]
+            }
+        }
+    }
+}

@@ -1,0 +1,22 @@
+{
+    "display": {
+        "icon": {
+            "item": "minecraft:dragon_breath"
+        },
+        "title": "¡Hay más de donde vino eso!",
+        "description": "Consigue 10 Eliminaciones con el Kit Alquimia"
+    },
+    "parent": "boucraft_arena_ffa:ffa/kit_root",
+    "criteria": {
+        "purple_kit_criteria": {
+            "trigger": "minecraft:impossible",
+            "conditions": {
+                "requirements": [
+                    [
+                        "minecraft:impossible"
+                    ]
+                ]
+            }
+        }
+    }
+}

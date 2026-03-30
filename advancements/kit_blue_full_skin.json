@@ -1,0 +1,23 @@
+{
+    "display": {
+        "icon": {
+            "item": "minecraft:iron_sword"
+        },
+        "title": "¡PvP FullSkin!",
+        "description": "Quitate la armadura y elimina a un Jugador",
+        "frame": "challenge"
+    },
+    "parent": "boucraft_arena_ffa:ffa/kit_blue",
+    "criteria": {
+        "blue_kit_criteria": {
+            "trigger": "minecraft:impossible",
+            "conditions": {
+                "requirements": [
+                    [
+                        "minecraft:impossible"
+                    ]
+                ]
+            }
+        }
+    }
+}

@@ -1,0 +1,22 @@
+{
+    "display": {
+        "icon": {
+            "item": "minecraft:spectral_arrow"
+        },
+        "title": "Por si te quedaste sin luz",
+        "description": "Golpea a un jugador con una flecha de fuego."
+    },
+    "parent": "boucraft_arena_ffa:ffa/kit_green",
+    "criteria": {
+        "green_kit_criteria": {
+            "trigger": "minecraft:impossible",
+            "conditions": {
+                "requirements": [
+                    [
+                        "minecraft:impossible"
+                    ]
+                ]
+            }
+        }
+    }
+}

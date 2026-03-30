@@ -1,0 +1,22 @@
+{
+    "display": {
+        "icon": {
+            "item": "minecraft:leather_chestplate"
+        },
+        "title": "Un Poco de FFA",
+        "description": "Equipate los 4 Kits clasicos"
+    },  
+    "parent": "boucraft_arena_ffa:ffa/root",
+    "criteria": {
+        "first_kit_use": {
+            "trigger": "minecraft:impossible",
+            "conditions": {
+                "requirements": [
+                    [
+                        "minecraft:impossible"
+                    ]
+                ]
+            }
+        }
+    }
+}

@@ -1,0 +1,23 @@
+{
+    "display": {
+        "icon": {
+            "item": "minecraft:arrow"
+        },
+        "title": "Desde lejos no se vé",
+        "description": "Realiza una eliminación a más de 45 metros",
+        "frame": "challenge"
+    },
+    "parent": "boucraft_arena_ffa:ffa/kit_green",
+    "criteria": {
+        "green_kit_criteria": {
+            "trigger": "minecraft:impossible",
+            "conditions": {
+                "requirements": [
+                    [
+                        "minecraft:impossible"
+                    ]
+                ]
+            }
+        }
+    }
+}

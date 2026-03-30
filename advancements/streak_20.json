@@ -1,0 +1,23 @@
+{
+    "display": {
+        "icon": {
+            "item": "minecraft:elytra"
+        },
+        "title": "Ando cerquita del cielo",
+        "description": "Consigue 20 Eliminaciones sin morir",
+        "frame": "goal"
+    },
+    "parent": "boucraft_arena_ffa:ffa/streak_15",
+    "criteria": {
+        "streak_criteria": {
+            "trigger": "minecraft:impossible",
+            "conditions": {
+                "requirements": [
+                    [
+                        "minecraft:impossible"
+                    ]
+                ]
+            }
+        }
+    }
+}

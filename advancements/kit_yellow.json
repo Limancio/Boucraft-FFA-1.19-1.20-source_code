@@ -1,0 +1,23 @@
+{
+    "display": {
+        "icon": {
+            "item": "minecraft:crossbow"
+        },
+        "title": "Saliendo a cazár",
+        "description": "Consigue 10 Eliminaciones con el Kit Cazador"
+    },
+    "parent": "boucraft_arena_ffa:ffa/kit_root",
+    "hidden": true,
+    "criteria": {
+        "yellow_kit_criteria": {
+            "trigger": "minecraft:impossible",
+            "conditions": {
+                "requirements": [
+                    [
+                        "minecraft:impossible"
+                    ]
+                ]
+            }
+        }
+    }
+}

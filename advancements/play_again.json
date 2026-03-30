@@ -1,0 +1,23 @@
+{
+    "display": {
+        "icon": {
+            "item": "minecraft:diamond_sword"
+        },
+        "title": "Cliente habitual",
+        "description": "Juega la arena FFA 5 veces o más",
+        "frame": "goal"
+    },  
+    "parent": "boucraft_arena_ffa:ffa/play_root",
+    "criteria": {
+        "play_again_criteria": {
+            "trigger": "minecraft:impossible",
+            "conditions": {
+                "requirements": [
+                    [
+                        "minecraft:impossible"
+                    ]
+                ]
+            }
+        }
+    }
+}
